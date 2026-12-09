@@ -1,0 +1,1 @@
+const o={parameters:{controls:{matchers:{color:/(background|color)$/i}},a11y:{test:"error"},backgrounds:{disable:!0}},globalTypes:{theme:{description:"Color mode",toolbar:{title:"Theme",icon:"circlehollow",items:["light","dark"],dynamicTitle:!0}}},initialGlobals:{theme:"light"},decorators:[(e,t)=>(document.documentElement.dataset.theme=t.globals.theme,e())]};export{o as default};
