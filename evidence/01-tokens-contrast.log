@@ -1,0 +1,54 @@
+=== npm run tokens ===
+
+> roy-ds@0.1.0 tokens
+> node scripts/build-tokens.mjs
+
+tokens: 144 tokens resolved (primitive 75 + semantic 26/mode + component 43) -> src/tokens/{tokens.css,tokens.ts,tokens.resolved.json}
+
+=== npm run check:contrast ===
+
+> roy-ds@0.1.0 check:contrast
+> node scripts/check-contrast.mjs
+
+
+[light]
+  PASS body text on page: 16.83:1 (min 4.5:1) #101828 on #F7F9FC
+  PASS body text on surface: 17.75:1 (min 4.5:1) #101828 on #FFFFFF
+  PASS muted text on page: 6.63:1 (min 4.5:1) #4A5A73 on #F7F9FC
+  PASS muted text on surface: 7.00:1 (min 4.5:1) #4A5A73 on #FFFFFF
+  PASS primary button label: 5.47:1 (min 4.5:1) #FFFFFF on #0F766E
+  PASS primary button label (hover): 7.58:1 (min 4.5:1) #FFFFFF on #115E59
+  PASS danger button label: 4.83:1 (min 4.5:1) #FFFFFF on #DC2626
+  PASS accent text/links on page: 5.19:1 (min 4.5:1) #0F766E on #F7F9FC
+  PASS accent text on subtle bg: 4.86:1 (min 4.5:1) #0F766E on #CCFBF1
+  PASS error text: 6.13:1 (min 4.5:1) #B91C1C on #F7F9FC
+  PASS error text on error bg: 5.30:1 (min 4.5:1) #B91C1C on #FEE2E2
+  PASS success badge text: 4.57:1 (min 4.5:1) #15803D on #DCFCE7
+  PASS warning badge text: 4.51:1 (min 4.5:1) #B45309 on #FEF3C7
+  PASS info badge text: 5.49:1 (min 4.5:1) #1D4ED8 on #DBEAFE
+  PASS input text: 17.75:1 (min 4.5:1) #101828 on #FFFFFF
+  PASS focus ring (UI component): 3.55:1 (min 3:1) #0D9488 on #F7F9FC
+  PASS input border (UI component): 4.49:1 (min 3:1) #64748F on #F7F9FC
+  PASS active tab indicator (UI component): 5.47:1 (min 3:1) #0F766E on #FFFFFF
+
+[dark]
+  PASS body text on page: 18.16:1 (min 4.5:1) #F7F9FC on #0A0F1A
+  PASS body text on surface: 16.83:1 (min 4.5:1) #F7F9FC on #101828
+  PASS muted text on page: 10.88:1 (min 4.5:1) #B9C4D6 on #0A0F1A
+  PASS muted text on surface: 10.08:1 (min 4.5:1) #B9C4D6 on #101828
+  PASS primary button label: 8.83:1 (min 4.5:1) #04241F on #2DD4BF
+  PASS primary button label (hover): 11.11:1 (min 4.5:1) #04241F on #5EEAD4
+  PASS danger button label: 4.83:1 (min 4.5:1) #FFFFFF on #DC2626
+  PASS accent text/links on page: 12.95:1 (min 4.5:1) #5EEAD4 on #0A0F1A
+  PASS accent text on subtle bg: 5.13:1 (min 4.5:1) #5EEAD4 on #115E59
+  PASS error text: 6.93:1 (min 4.5:1) #F87171 on #0A0F1A
+  PASS error text on error bg: 5.84:1 (min 4.5:1) #F87171 on #450A0A
+  PASS success badge text: 8.55:1 (min 4.5:1) #4ADE80 on #052E16
+  PASS warning badge text: 8.97:1 (min 4.5:1) #FBBF24 on #451A03
+  PASS info badge text: 5.78:1 (min 4.5:1) #60A5FA on #172554
+  PASS input text: 16.83:1 (min 4.5:1) #F7F9FC on #101828
+  PASS focus ring (UI component): 12.95:1 (min 3:1) #5EEAD4 on #0A0F1A
+  PASS input border (UI component): 6.63:1 (min 3:1) #8A99B0 on #0A0F1A
+  PASS active tab indicator (UI component): 12.00:1 (min 3:1) #5EEAD4 on #101828
+
+contrast: all 36 pairs pass in light and dark.

@@ -1,0 +1,19 @@
+
+> roy-ds@0.1.0 build
+> npm run tokens && tsc -b && vite build
+
+
+> roy-ds@0.1.0 tokens
+> node scripts/build-tokens.mjs
+
+tokens: 144 tokens resolved (primitive 75 + semantic 26/mode + component 43) -> src/tokens/{tokens.css,tokens.ts,tokens.resolved.json}
+token guard: all var() references in src resolve to defined tokens.
+vite v6.4.6 building for production...
+transforming...
+✓ 41 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   0.43 kB │ gzip:  0.29 kB
+dist/assets/index-DGF1Iyp6.css   13.49 kB │ gzip:  3.20 kB
+dist/assets/index-DWYYwwjS.js   233.48 kB │ gzip: 73.08 kB
+✓ built in 13.70s

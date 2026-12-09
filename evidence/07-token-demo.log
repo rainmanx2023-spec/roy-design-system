@@ -1,0 +1,10 @@
+
+> roy-ds@0.1.0 tokens
+> node scripts/build-tokens.mjs
+
+tokens: 144 tokens resolved (primitive 75 + semantic 26/mode + component 43) -> src/tokens/{tokens.css,tokens.ts,tokens.resolved.json}
+token guard: all var() references in src resolve to defined tokens.
+
+contrast: all 36 pairs pass in light and dark.
+build ok
+token-after screenshot done

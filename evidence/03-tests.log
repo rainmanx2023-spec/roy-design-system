@@ -1,0 +1,37 @@
+
+> roy-ds@0.1.0 test
+> vitest run
+
+
+ RUN  v3.2.7 /home/hatch/workspace/goals/japan-job-search-and-freelance-preparation/files/monetization-30d/skill-sprint/react-ds
+
+ ✓ src/components/Button/Button.test.tsx (4 tests) 4685ms
+   ✓ Button > renders its label and fires onClick  2177ms
+   ✓ Button > is keyboard activatable with Enter and Space  542ms
+   ✓ Button > blocks activation and exposes aria-busy while loading  662ms
+   ✓ Button > has no axe violations in any variant  1214ms
+ ✓ src/components/Input/Input.test.tsx (4 tests) 5614ms
+   ✓ Input > associates the label and hint with the field  1097ms
+   ✓ Input > accepts typed input  868ms
+   ✓ Input > has no axe violations in default and error states  3402ms
+ ✓ src/components/Tabs/Tabs.test.tsx (4 tests) 8495ms
+   ✓ Tabs > shows the first panel by default with correct ARIA wiring  3025ms
+   ✓ Tabs > moves selection with Arrow keys and skips disabled tabs  3000ms
+   ✓ Tabs > uses roving tabindex so only the active tab is tabbable  685ms
+   ✓ Tabs > has no axe violations  1699ms
+ ✓ src/components/Badge/Badge.test.tsx (2 tests) 3596ms
+   ✓ Badge > renders its text label so status is never color-only  996ms
+   ✓ Badge > has no axe violations across tones  2515ms
+ ✓ src/components/Select/Select.test.tsx (3 tests) 5198ms
+   ✓ Select > lets the user pick an option  2607ms
+   ✓ Select > exposes the error state  381ms
+   ✓ Select > has no axe violations  2187ms
+ ✓ src/components/Card/Card.test.tsx (2 tests) 3376ms
+   ✓ Card > renders title, description, body and footer  2043ms
+   ✓ Card > has no axe violations  1184ms
+
+ Test Files  6 passed (6)
+      Tests  19 passed (19)
+   Start at  08:20:33
+   Duration  71.58s (transform 5.71s, setup 29.89s, collect 27.04s, tests 30.96s, environment 84.56s, prepare 15.01s)
+
