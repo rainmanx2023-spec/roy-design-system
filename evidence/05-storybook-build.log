@@ -71,4 +71,4 @@ storybook-static/assets/DocsRenderer-CFRXHY34-45n_uFyo.js      888.18 kB │ gzi
 - Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
 ✓ built in 1m 42s
 info => Preview built ([38;2;181;126;229m1.95 min[39m)
-info => Output directory: /home/hatch/workspace/goals/japan-job-search-and-freelance-preparation/files/monetization-30d/skill-sprint/react-ds/storybook-static
+info => Output directory: ./storybook-static

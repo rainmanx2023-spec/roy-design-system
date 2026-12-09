@@ -67,6 +67,83 @@ built the same way and published on GitHub Pages.
   domain this system pattern comes from: dense data, status-heavy states,
   light and dark modes.
 
+## Install
+
+This is a source repository, not an npm package yet (package publishing is
+on the roadmap below). Clone it and install dependencies:
+
+```bash
+git clone https://github.com/rainmanx2023-spec/roy-design-system.git
+cd roy-design-system
+npm install
+```
+
+Requirements: Node.js with npm (the build uses Vite 6, TypeScript 5.8, and
+React 19). `npm run verify` runs the full gate: token build, WCAG contrast
+check, strict typecheck, the 19-test suite, and the production build.
+
+## Usage
+
+Import the token stylesheet once at your app entry, then import components
+from `src/index.ts`. Dark mode is switched by setting
+`data-theme="dark"` on the `<html>` element; the semantic token layer
+remaps, component styles do not change.
+
+```tsx
+import './src/global.css'; // pulls in the generated token variables
+import { Button, Input, Tabs } from './src/index';
+
+export function OrderForm() {
+  return (
+    <form>
+      <Input
+        label="Amount"
+        suffix="USD"
+        inputMode="decimal"
+        error="Amount is below the US$10 minimum."
+      />
+      <Button variant="primary" size="md" type="submit">
+        Place order
+      </Button>
+      <Button variant="secondary" loading>
+        Processing
+      </Button>
+    </form>
+  );
+}
+
+export function Sections() {
+  return (
+    <Tabs
+      label="Account sections"
+      items={[
+        { id: 'trade', label: 'Trade ticket', content: <p>…</p> },
+        { id: 'states', label: 'States', content: <p>…</p> },
+      ]}
+    />
+  );
+}
+```
+
+Component notes:
+
+- `Button` — variants `primary | secondary | ghost | danger`, sizes
+  `sm | md | lg`; `loading` shows a spinner, sets `aria-busy`, and blocks
+  activation. All native `<button>` attributes pass through.
+- `Input` — `label` is required; `hint` and `error` are wired through
+  `aria-describedby`, `error` also sets `aria-invalid` and renders with
+  `role="alert"`. `suffix` shows a unit inside the field.
+- `Select` — a styled native `<select>` with the same label/hint/error
+  wiring as `Input`; options come from a typed `SelectOption[]`.
+- `Card`, `Badge`, `Tabs` — see the Storybook stories in
+  `src/components/*/*.stories.tsx` for every variant and state. `Tabs`
+  follows the WAI-ARIA APG pattern (roving tabindex, Arrow/Home/End keys).
+
+To change a visual value, edit `tokens/tokens.json` and run
+`npm run tokens`; the CSS variables and the typed `TokenName` map in
+`src/tokens/` are regenerated, and `npm run check:contrast` re-validates
+every checked pair.
+
 ## Run it
 
 ```bash

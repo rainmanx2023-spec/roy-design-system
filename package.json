@@ -41,5 +41,11 @@
     "typescript": "~5.8.3",
     "vite": "^6.3.5",
     "vitest": "^3.2.0"
-  }
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/rainmanx2023-spec/roy-design-system.git"
+  },
+  "homepage": "https://github.com/rainmanx2023-spec/roy-design-system#readme"
 }

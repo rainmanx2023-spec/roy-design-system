@@ -3,7 +3,7 @@
 > vitest run
 
 
- RUN  v3.2.7 /home/hatch/workspace/goals/japan-job-search-and-freelance-preparation/files/monetization-30d/skill-sprint/react-ds
+ RUN  v3.2.7 .
 
  ✓ src/components/Button/Button.test.tsx (4 tests) 4685ms
    ✓ Button > renders its label and fires onClick  2177ms

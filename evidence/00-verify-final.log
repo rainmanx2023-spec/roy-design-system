@@ -63,7 +63,7 @@ contrast: all 36 pairs pass in light and dark.
 > vitest run
 
 
- RUN  v3.2.7 /home/hatch/workspace/goals/japan-job-search-and-freelance-preparation/files/monetization-30d/skill-sprint/react-ds
+ RUN  v3.2.7 .
 
  ✓ src/components/Input/Input.test.tsx (4 tests) 873ms
  ✓ src/components/Select/Select.test.tsx (3 tests) 860ms
